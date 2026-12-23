@@ -366,7 +366,7 @@ const playerStats = [
   { name: "EFE ŞANLI", appearances: 2, goals: 0, assists: 0, yellowCards: 1, redCards: 0 },
   { name: "BEKİR CAN GÜNLE", appearances: 1, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
   { name: "MERT ÇELİKKAYA", appearances: 2, goals: 0, assists: 0, yellowCards: 1, redCards: 0 },
-  { name: "MUHAMMED OK", appearances: 1, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
+  { name: "MUHAMMED OK", appearances: 2, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
   { name: "KADİR HEPSAĞ", appearances: 2, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
   { name: "EYMEN YURDCU", appearances: 2, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
   { name: "MUSTAFA KATIK", appearances: 1, goals: 0, assists: 0, yellowCards: 0, redCards: 0 },
